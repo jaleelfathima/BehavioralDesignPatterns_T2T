@@ -1,0 +1,1 @@
+public interface CommandObserver { void onCommandExecuted(String message); }

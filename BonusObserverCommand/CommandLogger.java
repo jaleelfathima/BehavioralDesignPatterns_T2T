@@ -1,0 +1,1 @@
+public class CommandLogger implements CommandObserver { @Override public void onCommandExecuted(String message) { System.out.println("[LOG] " + message); } }
